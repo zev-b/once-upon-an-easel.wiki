@@ -1,0 +1,64 @@
+### Sign Up
+- As an unregistered user, I can sign up for the website with a "Sign Up" button
+ - On the website splash-page, the I will be shown a form prompting me to sign up (/log in).
+ - After filling out and submitting the form with a username, email, and password, I am navigated with the gallery home-page.
+ - Upon **invalid** data entry into the form fields, I am prompted with relevant error messages, while my valid entries remain in their fields.
+
+### Log In
+- As a registered user, I can log in to my existing account with a "Log In" button
+ - On the website splash-page, I am shown a form prompting me to log in (/sign up).
+ - After filling out and submitting the form with my username, email, and password, I am presented with the gallery home-page.
+
+### Demo User
+- A user, I want to be able to demo the site without needing to log in or create an account
+ - I can click on a "Log in as Demo User" button to log me in and allow me access as a normal user, without providing explicit credentials.
+
+### Log out 
+- I can easily find a button to log out of the session
+ - I can log out of my account and be redirected to the Splash-Login Page, so that next time I visit, its a seamless login to re-enter the site. 
+
+
+
+## 1. Gallery Home
+
+### Create an art-piece display ("Contribution")
+- As a logged in user, I want to be able to post an art piece to display in the gallery
+ - When I'm on the `/new-art` page:
+  - I can upload an image and submit a new art piece for the gallery
+  - I can provide the following for this submission:
+    - Image
+    - Description / About the art-work 
+    - ("Category")
+
+### View Gallery
+- As a logged in user, I want to be able to view the site's art gallery
+ - When I am on the gallery home page I can view the art-work hosted on the site
+- As a logged in user, I want to be able to view a specific art-piece, and its associated Comments.
+
+### Updating the gallery
+- As a logged in user, I want to be able to edit my art-work posts by navigating to my "my contributions" page
+  - I can click "Edit" to make permanent changes to art I have posted.
+
+### Deleting from the gallery
+- As a logged in user, I want to be able to delete my contributions by clicking a Delete button associated with the art-work on the "my-contributions" page.
+  - I can click "Delete" to permanently delete an art-work I have contributed.
+
+
+## 2. Comments
+
+### Create Comments
+- As a logged in user, I want to be able to post new comments on art-work I admire.
+ - I can write and submit a new comment on an art-work.
+
+### Viewing Comments
+- As a logged in user, I want to be able to view a selection of the most recent comments on an art-piece.
+
+### Updating Comments
+- As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
+ - I can click "Edit" to make permanent changes to comments that I have posted
+
+### Deleting Comments
+- As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comments.
+ - I can click "Delete" to permanently delete a Comment I have posted.
+
+
