@@ -23,7 +23,6 @@
 
 ### Create an art-piece display ("Contribution")
 - As a logged in user, I want to be able to post an art piece to display in the gallery
- - When I'm on the `/new-art` page:
   - I can upload an image and submit a new art piece for the gallery
   - I can provide the following for this submission:
     - Image
