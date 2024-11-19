@@ -10,8 +10,8 @@
 # 4. Bids
 - Logged-in users can create, view, edit, and delete bids for an art-piece.
 
-# 4. Collections
+# 5. Collections
 - Logged-in users (artists) can create, view, edit, and delete their art collections.
 
-# 5. Comments 
+# 6. Comments 
 - Logged-in users can create, view, edit, and delete their comments.
