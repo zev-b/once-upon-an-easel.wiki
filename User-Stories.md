@@ -62,3 +62,21 @@
  - I can click "Delete" to permanently delete a Comment I have posted.
 
 
+## 3. Collections
+
+### Create Collections
+- As a logged in user, I want to be able to create an art collection for specific art pieces.
+ - I can write and submit a new comment on an art-work.
+
+### Viewing Collections
+- As a logged in user, I want to be able to view a collection by an artist.
+
+### Updating Collections
+- As a logged in user (artist), I want to be able to edit my collections by clicking an Edit button associated with the collection.
+ - I can click "Edit" to make permanent changes to collections that I have created for my art.
+
+### Deleting Collections
+- As a logged in user (artist), I want to be able to delete my collections by clicking a Delete button associated with the collection.
+ - I can click "Delete" to permanently delete a Collection I have created.
+
+
