@@ -4,8 +4,11 @@
 # 2. Tags
 - Logged-in users (artists) can create, view, edit, and delete tags associated with their art-work.
 
-# 3. Collections
+# 3. Favorites
+- Logged-in users can create, view, edit, and delete favorited art from their profile.
+
+# 4. Collections
 - Logged-in users (artists) can create, view, edit, and delete their art collections.
 
-# 4. Comments 
+# 5. Comments 
 - Logged-in users can create, view, edit, and delete their comments.
