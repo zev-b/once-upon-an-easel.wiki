@@ -43,7 +43,58 @@
   - I can click "Delete" to permanently delete an art-work I have contributed.
 
 
-## 2. Comments
+## 2. Tags
+
+### Create Tags
+- As a logged in user (artist), I want to be able to create a tag to be associated with an art piece.
+ - I can write and submit a new tag on an art-work.
+
+### Viewing Tags
+- As a logged in user, I want to be able to view the tags for an art piece.
+
+### Updating Tags
+- As a logged in user (artist), I want to be able to edit a tag associated with an art piece.
+ - I can click "Edit" to make permanent changes to tags that I have created for my art.
+
+### Deleting Tags
+- As a logged in user (artist), I want to be able to delete my tags by clicking a Delete button associated with the tag.
+ - I can click "Delete" to permanently delete a tag I have created.
+
+
+## 3. Tags
+
+### Create Bids
+- As a logged in user, I want to be able to create a bid for an art piece.
+ - I can submit a bid for an art-piece.
+
+### Viewing Bids
+- As a logged in user, I want to be able to view a bid I have submitted for an art piece.
+
+### Updating Bids
+- As a logged in user, I want to be able to edit a bid associated with an art piece.
+ - I can click "Edit" to make permanent changes to a bid that I have submitted for an art-piece.
+
+### Deleting Bids
+- As a logged in user, I want to be able to delete my bid by clicking a Delete button associated with the bid.
+ - I can click "Delete" to permanently delete a bid I have submitted.
+
+
+## 4. Favorites
+
+### Create Favorites
+- As a logged in user, I want to be able to favorite an art piece.
+ - I can favorite an art-piece.
+
+### Viewing Favorites
+- As a logged in user, I want to be able to view favorited art-pieces.
+
+### Deleting Favorites
+- As a logged in user, I want to be able to delete a favorite by clicking a Delete button associated with the favorite.
+ - I can click to permanently delete a favorite I have submitted.
+
+
+
+## 5. Comments
 
 ### Create Comments
 - As a logged in user, I want to be able to post new comments on art-work I admire.
@@ -61,7 +112,7 @@
  - I can click "Delete" to permanently delete a Comment I have posted.
 
 
-## 3. Collections
+## 6. Collections
 
 ### Create Collections
 - As a logged in user, I want to be able to create an art collection for specific art pieces.
