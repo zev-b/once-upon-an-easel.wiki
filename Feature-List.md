@@ -7,6 +7,9 @@
 # 3. Favorites
 - Logged-in users can create, view, edit, and delete favorited art from their profile.
 
+# 4. Bids
+- Logged-in users can create, view, edit, and delete bids for an art-piece.
+
 # 4. Collections
 - Logged-in users (artists) can create, view, edit, and delete their art collections.
 
