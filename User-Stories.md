@@ -27,20 +27,19 @@
   - I can provide the following for this submission:
     - Image
     - Description / About the art-work 
-    - ("Category")
+    - Up to 3 Tags
 
 ### View Gallery
 - As a logged in user, I want to be able to view the site's art gallery
  - When I am on the gallery home page I can view the art-work hosted on the site
-- As a logged in user, I want to be able to view a specific art-piece, and its associated Comments.
 
 ### Updating the gallery
-- As a logged in user, I want to be able to edit my art-work posts by navigating to my "my contributions" page
-  - I can click "Edit" to make permanent changes to art I have posted.
+- As a logged in user, I want to be able to edit my art-work posts by navigating to my "my art" page
+  - I can click the "Edit" button to make permanent changes to art I have posted.
 
 ### Deleting from the gallery
-- As a logged in user, I want to be able to delete my contributions by clicking a Delete button associated with the art-work on the "my-contributions" page.
-  - I can click "Delete" to permanently delete an art-work I have contributed.
+- As a logged in user, I want to be able to delete my contributions by clicking a Delete button associated with the art-work on the "my-art" page.
+  - I can click the "Delete" button to permanently delete an art-work I have contributed.
 
 
 ## 2. Tags
@@ -60,8 +59,8 @@
 - As a logged in user (artist), I want to be able to delete my tags by clicking a Delete button associated with the tag.
  - I can click "Delete" to permanently delete a tag I have created.
 
-
-## 3. Tags
+# ---- Future Features: ----
+## 3. Bids
 
 ### Create Bids
 - As a logged in user, I want to be able to create a bid for an art piece.
